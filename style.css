@@ -1,0 +1,23 @@
+@font-face { font-family: Marcellus; src: url(marcellus.ttf); font-display: swap; }
+:root { --ink: #1d2b3e; --paper: #f6f1e7; --pencil: #5c5a55; --saffron: #e3a02f; --sea: #23645f; }
+* { box-sizing: border-box; }
+html { background: var(--ink); }
+body { margin: 0; color: var(--ink); font: 1.06rem/1.62 "Mulish", "Avenir Next", "Segoe UI", sans-serif; }
+main { max-width: 62rem; margin: 2.2rem auto; padding: clamp(1.6rem, 5vw, 4.5rem); background: var(--paper) url(paper.jpg); box-shadow: 0 1.2rem 2.4rem #0007; clip-path: polygon(0 .4%, 12% 0, 27% .3%, 44% .05%, 63% .35%, 81% 0, 100% .25%, 99.6% 22%, 100% 47%, 99.7% 71%, 100% 99.7%, 78% 100%, 55% 99.75%, 31% 100%, 9% 99.7%, 0 100%, .3% 66%, 0 38%); }
+h1, h2 { font-family: Marcellus, Georgia, serif; font-weight: 400; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 7.5vw, 4.6rem); margin: 0 0 1.2rem; max-width: 13ch; }
+h2 { font-size: 1.75rem; margin: 3rem 0 .7rem; }
+p, li { max-width: 38rem; }
+h1 + p { font-size: 1.24rem; }
+a { color: var(--sea); text-underline-offset: .2em; }
+.top { display: flex; align-items: center; gap: .8rem; margin-bottom: 3rem; font-family: Marcellus, Georgia, serif; font-size: 1.3rem; }
+.top img { width: 2.9rem; border-radius: .6rem; }
+.top a { color: inherit; text-decoration: none; }
+.sheets { display: flex; gap: clamp(.8rem, 3vw, 2.2rem); margin: 3.4rem 0; align-items: flex-start; }
+.sheets img { width: 100%; min-width: 0; flex: 1; display: block; box-shadow: 0 .7rem 1.6rem #1d2b3e55; }
+.sheets img:nth-child(2) { margin-top: 3.2rem; }
+.sheets img:nth-child(3) { margin-top: 1.1rem; }
+.note { color: var(--pencil); font-size: .95rem; }
+footer { max-width: 62rem; margin: 0 auto 2.5rem; padding: 0 clamp(1.6rem, 5vw, 4.5rem); color: #f1ebdd; font-size: .95rem; }
+footer a { color: #f1ebdd; margin-right: 1.4rem; }
+@media (max-width: 34rem) { main { margin: .7rem .6rem 1.6rem; } .sheets img:nth-child(3) { display: none; } }
